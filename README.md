@@ -51,10 +51,8 @@ Tombol di pojok kanan atas untuk berganti antara tema terang dan tema gelap, den
 ## Cara Menjalankan Program
 
 1. Buka folder aplikasi CaliSphere.
-2. Klik dua kali file **`CaliSphere.exe`**.
+2. Klik dua kali file `CaliSphere.exe` atau jalankan `python projek.py`.
 3. Aplikasi akan terbuka pada halaman beranda. Tekan **AYO LATIHAN**, pilih mode latihan, lalu tekan **MULAI** untuk memulai timer.
-
-> Tidak perlu menginstal Python atau pustaka tambahan jika menjalankan lewat file `.exe`.
 
 ## Teknologi yang Digunakan
 - Python 3
